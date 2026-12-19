@@ -51,10 +51,10 @@ export default function TermsOfServicePage() {
             These Terms of Service (&quot;Terms&quot;) govern your use of{" "}
             <strong>{constants.studioName}</strong> at{" "}
             <a
-              href="https://www.getidphotoai.ae/"
+              href="https://www.getidphotoai.com/"
               className="font-medium text-emerald-700 underline underline-offset-2 hover:text-emerald-800"
             >
-              https://www.getidphotoai.ae/
+              https://www.getidphotoai.com/
             </a>{" "}
             (&quot;Service&quot;). By accessing or purchasing from the Service,
             you agree to these Terms.

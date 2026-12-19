@@ -53,10 +53,10 @@ export default function PrivacyPolicyPage() {
             <strong>{constants.studioName}</strong> (&quot;we&quot;,
             &quot;us&quot;, or &quot;our&quot;), operating at{" "}
             <a
-              href="https://www.getidphotoai.ae/"
+              href="https://www.getidphotoai.com/"
               className="font-medium text-emerald-700 underline underline-offset-2 hover:text-emerald-800"
             >
-              https://www.getidphotoai.ae/
+              https://www.getidphotoai.com/
             </a>
             , collects, uses, stores, and deletes personal data when you use our
             online ID and passport photo services in the United Arab Emirates.
@@ -333,10 +333,10 @@ export default function PrivacyPolicyPage() {
               &quot;Last updated&quot; date at the top of this page will change
               when we do. Continued use of{" "}
               <a
-                href="https://www.getidphotoai.ae/"
+                href="https://www.getidphotoai.com/"
                 className="font-medium text-emerald-700 underline underline-offset-2 hover:text-emerald-800"
               >
-                getidphotoai.ae
+                getidphotoai.com
               </a>{" "}
               after updates constitutes acceptance of the revised Policy where
               permitted by law.
@@ -385,10 +385,10 @@ export default function PrivacyPolicyPage() {
               <li>
                 <strong>Website:</strong>{" "}
                 <a
-                  href="https://www.getidphotoai.ae/"
+                  href="https://www.getidphotoai.com/"
                   className="font-medium text-emerald-700 underline underline-offset-2 hover:text-emerald-800"
                 >
-                  https://www.getidphotoai.ae/
+                  https://www.getidphotoai.com/
                 </a>
               </li>
             </ul>

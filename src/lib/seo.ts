@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import type { Locale } from "@/i18n/config";
 
 /** Canonical site origin for SEO, sitemap, and structured data. */
-export const SITE_URL = "https://www.getidphotoai.ae";
+export const SITE_URL = "https://www.getidphotoai.com";
 
 export const SITE_NAME = "GetIDPhotoAI";
 

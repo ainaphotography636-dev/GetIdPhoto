@@ -52,10 +52,10 @@ export default function RefundPolicyPage() {
             <strong>{constants.studioName}</strong> (&quot;we&quot;,
             &quot;us&quot;, or &quot;our&quot;), operating at{" "}
             <a
-              href="https://www.getidphotoai.ae/"
+              href="https://www.getidphotoai.com/"
               className="font-medium text-emerald-700 underline underline-offset-2 hover:text-emerald-800"
             >
-              https://www.getidphotoai.ae/
+              https://www.getidphotoai.com/
             </a>
             , issues refunds for digital ID and passport photo purchases in the
             United Arab Emirates.
@@ -307,10 +307,10 @@ export default function RefundPolicyPage() {
               <li>
                 <strong>Website:</strong>{" "}
                 <a
-                  href="https://www.getidphotoai.ae/"
+                  href="https://www.getidphotoai.com/"
                   className="font-medium text-emerald-700 underline underline-offset-2 hover:text-emerald-800"
                 >
-                  https://www.getidphotoai.ae/
+                  https://www.getidphotoai.com/
                 </a>
               </li>
             </ul>

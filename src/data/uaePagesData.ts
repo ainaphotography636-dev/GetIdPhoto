@@ -40,7 +40,7 @@ export const uaePagesData: Record<string, PageSpec> = {
       "No smiling or mouth open",
       "Hijab allowed with clear facial boundary",
     ],
-    canonical: "https://www.getidphotoai.ae/uae-emirates-id-photo",
+    canonical: "https://www.getidphotoai.com/uae-emirates-id-photo",
     overviewLead:
       "ICP Smart Services checks an Emirates ID card portrait at 35×45 mm on a plain white field, with the head filling most of the card and the mouth shut.",
     areaServed: [
@@ -71,7 +71,7 @@ export const uaePagesData: Record<string, PageSpec> = {
       "No reflections on glasses",
       "High contrast with background",
     ],
-    canonical: "https://www.getidphotoai.ae/dubai-visa-photo",
+    canonical: "https://www.getidphotoai.com/dubai-visa-photo",
     overviewLead:
       "GDRFA Dubai reviews entry permits, residence renewals, and family sponsorship on a pure white portrait, printed at 43×55 mm or uploaded at 35×45 mm.",
     areaServed: ["Dubai"],
@@ -92,7 +92,7 @@ export const uaePagesData: Record<string, PageSpec> = {
       "Neutral facial expression",
       "Uniform facial lighting",
     ],
-    canonical: "https://www.getidphotoai.ae/uae-visa-photo",
+    canonical: "https://www.getidphotoai.com/uae-visa-photo",
     overviewLead:
       "MOHRE work-permit desks, and residency portals in Abu Dhabi, Sharjah, and the northern emirates, take 35×45 mm or 40×60 mm on white or light grey.",
     areaServed: [
@@ -120,7 +120,7 @@ export const uaePagesData: Record<string, PageSpec> = {
       "Full face visibility without shadows",
       "Biometric facial scaling",
     ],
-    canonical: "https://www.getidphotoai.ae/uae-passport-photo",
+    canonical: "https://www.getidphotoai.com/uae-passport-photo",
     overviewLead:
       "The Federal Passport Authority prints an Emirati citizen portrait at 40×60 mm on a crisp white field, and allows a kandora or ghutra when the full face stays visible.",
     areaServed: ["United Arab Emirates"],
